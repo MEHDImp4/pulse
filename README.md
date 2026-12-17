@@ -26,6 +26,10 @@
 
 ---
 
+## At a glance
+
+**Application:** Discord music bot · **Deployment:** Docker, Unraid or Node.js · **Interface:** Discord commands and optional web dashboard.
+
 ## Why Pulse?
 
 Pulse brings music into your Discord voice channels without handing control to a third-party hosted bot. Run it on **Unraid, Docker, a VPS, or your own computer**. Each Discord server gets its own playback sessions and queue, while the music library and settings persist across restarts.
@@ -319,3 +323,7 @@ Pulse is open source under the [MIT License](LICENSE). It is not affiliated with
 <p align="center"><strong>Built for shared listening. Hosted by you.</strong></p>
 
 <p align="center"><a href="#pulse">Back to top</a> · <a href="README.fr.md">Documentation en français</a></p>
+
+---
+
+[Developer portfolio](https://github.com/MEHDImp4) · [Issues](https://github.com/MEHDImp4/pulse/issues) · [Actions](https://github.com/MEHDImp4/pulse/actions)
